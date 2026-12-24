@@ -1,0 +1,13 @@
+name: "kwant"
+description: "Self-hosted app for building and running a team of AI agents. Each bot gets its own role, model, skills and rules, and bots hand work to each other, run routines on a schedule and ask before risky steps. Free under AGPL-3.0; model use runs on your own accounts or API keys."
+source_url: "https://kwant.si/"
+category: "Open Source Agent Platforms"
+tags:
+  - "Open Source"
+  - "Self-Hosted"
+  - "AGPL 3.0"
+  - "Local Desktop"
+  - "Multi-Agent"
+icon_url: "https://icons.duckduckgo.com/ip3/kwant.si.ico"
+markdown: "## Details\n\n- Runs on: macOS, Windows (beta), Linux (beta), Docker or a server\n- Language: Rust, with a React interface and SQLite\n- Models: Claude, Codex or Grok CLI logins, API keys, or an OpenAI-compatible server\n\n## Pricing\n\nFree and open source (AGPL-3.0). Model use runs on your own accounts or API keys.\n\n## Links\n\n- Website: <https://kwant.si/>\n- Repository: <https://github.com/alexsergivan/kwant>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-24 08:50"
