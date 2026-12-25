@@ -1,0 +1,13 @@
+name: "MartLLM"
+description: "Hosted marketplace and MCP server putting 1,443 chat, image, video, speech and music models behind one API key, with an agent-first quote call that prices the exact request before it runs. No free tier; pay per call from a $5 top-up."
+source_url: "https://martllm.com/"
+category: "Agent Marketplaces"
+tags:
+  - "marketplace"
+  - "api"
+  - "paid"
+  - "ai-powered"
+  - "developers"
+icon_url: "https://icons.duckduckgo.com/ip3/martllm.com.ico"
+markdown: "## Pricing\n\nPaid, per call, from a $5 top-up. No free tier. Every call is quoted first and a failed request costs nothing.\n\n## Links\n\n- Website: <https://martllm.com/>\n- MCP docs: <https://martllm.com/docs/mcp>\n"
+updated_at: "2026-12-25 03:12"
