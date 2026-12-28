@@ -1,0 +1,13 @@
+name: "aiFetchly"
+description: "Open-source desktop AI agent for business tasks: web research, document work, email drafts and scheduled workflows, extended with skills, plugins, MCP tools and subagents."
+source_url: "https://www.aifetchly.com"
+category: "Open Source Agent Platforms"
+tags:
+  - "Open Source"
+  - "Apache 2.0"
+  - "Local Desktop"
+  - "Freemium"
+  - "Business Automation"
+featured: false
+markdown: "## Overview\n\naiFetchly is a desktop app that runs an AI agent on your own computer. The agent can research the web in a managed browser, work with documents, draft and send customer emails, and run scheduled jobs. Documents, chats and history stay in a local SQLite database.\n\n## Features\n\n- Subagents with their own prompt, tool allowlist and resource limits\n- Installable skills, plugins and MCP servers\n- Permission rules for tools, with a log of each tool call\n- Local models through Ollama or LM Studio, or hosted ones through OpenAI, OpenRouter or a compatible endpoint\n- Extraction of contact data from websites, and email outreach\n\n## Pricing\n\nFreemium. Community is free. Go costs $5, Plus $10 and Pro $30 a month and add hosted AI allowances and support.\n\n## Links\n\n- Website: <https://www.aifetchly.com>\n- Pricing: <https://www.aifetchly.com/pricing-plan>\n- Repository: <https://github.com/robertzengcn/aiFetchly>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-28 12:03"
